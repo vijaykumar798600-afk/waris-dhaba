@@ -8,14 +8,12 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <link rel="stylesheet"
 href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 <style>
-
 *{
     margin:0;
     padding:0;
@@ -27,22 +25,22 @@ html{
 }
 
 body{
-    font-family:Arial, sans-serif;
+    font-family:Arial,"Noto Sans Gurmukhi",sans-serif;
     background:#f8f0e4;
     color:#222;
 }
 
 /* ================= TOP BAR ================= */
 
-.top-bar{
+.topbar{
     height:50px;
     background:#080604;
-    border-bottom:1px solid #4c3915;
-    color:#fff;
+    color:#eee;
+    border-bottom:1px solid #493510;
     display:flex;
-    align-items:center;
     justify-content:space-between;
-    padding:0 9%;
+    align-items:center;
+    padding:0 8%;
     font-size:14px;
 }
 
@@ -50,17 +48,18 @@ body{
 .top-right{
     display:flex;
     align-items:center;
-    gap:28px;
+    gap:25px;
 }
 
-.top-bar i{
-    color:#f5bf32;
+.topbar i{
+    color:#f4c331;
     margin-right:7px;
 }
 
-.top-right i{
-    margin-right:18px;
-    font-size:18px;
+.social{
+    display:flex;
+    gap:18px;
+    font-size:16px;
 }
 
 /* ================= NAVBAR ================= */
@@ -71,383 +70,388 @@ body{
     display:flex;
     align-items:center;
     justify-content:space-between;
-    padding:0 8%;
-    border-bottom:1px solid #211b11;
+    padding:0 7%;
+    border-bottom:1px solid #251c0e;
+    position:relative;
+    z-index:10;
 }
 
 .logo{
-    color:#f4c34c;
+    color:#f4c331;
     font-family:"Noto Sans Gurmukhi",sans-serif;
-    font-size:38px;
+    font-size:36px;
     font-weight:800;
     white-space:nowrap;
+}
+
+.logo span{
+    color:#f4c331;
 }
 
 .nav-links{
     display:flex;
     align-items:center;
-    gap:42px;
+    gap:38px;
 }
 
 .nav-links a{
-    color:white;
+    color:#eee;
     text-decoration:none;
-    font-size:16px;
-    padding:30px 0;
+    font-size:15px;
+    padding:29px 0;
     position:relative;
 }
 
 .nav-links a:hover,
 .nav-links a.active{
-    color:#f5c23c;
+    color:#f4c331;
 }
 
-.nav-links a.active::after{
+.nav-links a.active:after{
     content:"";
     position:absolute;
-    bottom:0;
+    height:3px;
+    background:#f4c331;
     left:0;
     right:0;
-    height:3px;
-    background:#f5c23c;
+    bottom:17px;
 }
 
 .nav-buttons{
     display:flex;
-    gap:24px;
+    gap:18px;
 }
 
-.btn-outline,
-.btn-gold{
-    padding:13px 24px;
+.btn{
+    border:1px solid #d5a91f;
+    background:transparent;
+    color:white;
+    padding:13px 23px;
     border-radius:6px;
     font-size:15px;
     cursor:pointer;
-    text-decoration:none;
-    display:inline-flex;
-    align-items:center;
-    gap:10px;
 }
 
-.btn-outline{
-    color:white;
-    border:1px solid #d9a927;
-    background:transparent;
-}
-
-.btn-gold{
+.btn.gold{
+    background:#f5c343;
     color:#111;
-    background:#f5c23c;
-    border:1px solid #f5c23c;
+    border-color:#f5c343;
+}
+
+.btn i{
+    margin-right:9px;
 }
 
 /* ================= HERO ================= */
 
 .hero{
-    min-height:460px;
+    height:460px;
     position:relative;
-
-    background-image:
-    linear-gradient(
-        90deg,
-        rgba(0,0,0,.72) 0%,
-        rgba(0,0,0,.42) 45%,
-        rgba(0,0,0,.18) 100%
-    ),
-    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2000&q=90");
-
-    background-size:cover;
-    background-position:center;
+    background:
+    linear-gradient(90deg,
+        rgba(0,0,0,.88) 0%,
+        rgba(0,0,0,.70) 32%,
+        rgba(0,0,0,.20) 75%,
+        rgba(0,0,0,.55) 100%),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2000&q=90")
+    center/cover;
 }
 
 .hero-content{
-    width:78%;
-    margin:auto;
-    padding-top:55px;
+    position:absolute;
+    left:10%;
+    top:52px;
+    width:510px;
+    color:white;
 }
 
 .badge{
     display:inline-block;
-    border:1px solid #e9b72f;
-    color:#f6c43d;
-    border-radius:25px;
-    padding:7px 15px;
+    border:1px solid #e7b82d;
+    color:#f6ca40;
+    padding:8px 17px;
+    border-radius:30px;
     font-size:13px;
     margin-bottom:10px;
+    background:rgba(0,0,0,.35);
 }
 
 .hero h1{
-    color:#fff;
     font-family:"Noto Sans Gurmukhi",sans-serif;
-    font-size:72px;
-    line-height:1.05;
+    font-size:67px;
+    line-height:1.1;
+    color:white;
     font-weight:800;
-    text-shadow:0 3px 8px #000;
+    margin-bottom:8px;
 }
 
 .decor{
-    color:#f2bd32;
-    font-size:27px;
-    margin:4px 0;
+    color:#e9b52d;
+    font-size:28px;
+    margin:0 0 4px;
 }
 
 .tagline{
-    color:#f6c33d;
+    color:#f5c53b;
     font-family:"Noto Sans Gurmukhi",sans-serif;
-    font-size:25px;
-    font-weight:600;
+    font-size:23px;
+    font-weight:700;
     margin-bottom:10px;
 }
 
 .description{
-    color:white;
-    max-width:520px;
-    line-height:1.6;
     font-size:15px;
+    line-height:1.6;
+    color:#eee;
+    margin-bottom:18px;
 }
 
 .hero-buttons{
-    margin-top:18px;
     display:flex;
-    gap:15px;
+    gap:16px;
 }
 
-.hero-btn{
-    padding:13px 28px;
-    border-radius:5px;
-    text-decoration:none;
-    font-size:15px;
-    font-weight:bold;
+.hero-buttons .btn{
+    padding:13px 25px;
 }
 
-.menu-btn{
-    background:#f5c23c;
-    color:#111;
-}
-
-.video-btn{
-    border:1px solid #f5c23c;
-    color:white;
-    background:rgba(0,0,0,.55);
-}
-
-/* ================= HERO ARROWS ================= */
-
-.arrow{
+.slider{
     position:absolute;
-    top:45%;
-    width:42px;
-    height:42px;
-    border:1px solid white;
+    top:50%;
+    transform:translateY(-50%);
+    width:40px;
+    height:40px;
     border-radius:50%;
+    border:1px solid white;
+    background:rgba(0,0,0,.35);
     color:white;
     display:flex;
-    justify-content:center;
     align-items:center;
-    font-size:18px;
+    justify-content:center;
+    font-size:17px;
 }
 
-.arrow.left{
-    left:3%;
+.slider.left{
+    left:2.5%;
 }
 
-.arrow.right{
-    right:3%;
+.slider.right{
+    right:2.5%;
 }
 
 /* ================= FEATURES ================= */
 
 .features{
-    width:74%;
-    margin:-65px auto 0;
     position:relative;
-    z-index:5;
-
-    background:rgba(24,19,13,.95);
-    border:1px solid #54401a;
-    border-radius:14px;
-
+    margin:-1px auto 0;
+    width:74%;
+    min-height:85px;
+    background:#17130e;
+    border:1px solid #5e461b;
+    border-radius:15px;
+    transform:translateY(-1px);
     display:grid;
     grid-template-columns:repeat(5,1fr);
-    padding:17px 20px;
+    padding:13px 20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.35);
+    z-index:5;
 }
 
 .feature{
     display:flex;
     align-items:center;
     gap:14px;
-    padding:0 20px;
-    border-right:1px solid #777;
+    padding:5px 20px;
+    border-right:1px solid #696969;
 }
 
 .feature:last-child{
-    border:none;
+    border-right:0;
 }
 
 .feature i{
-    font-size:34px;
-    color:#f5c23c;
+    color:#f6c437;
+    font-size:32px;
+    width:38px;
+    text-align:center;
 }
 
 .feature h4{
-    color:#f5c23c;
+    color:#f6c437;
     font-size:14px;
-    margin-bottom:5px;
+    margin-bottom:4px;
 }
 
 .feature p{
     color:#ddd;
     font-size:13px;
-    line-height:1.4;
+    line-height:1.35;
 }
 
 /* ================= MENU ================= */
 
 .menu-section{
-    background:#faf3e8;
-    padding:40px 8% 60px;
+    background:#f8f0e4;
+    padding:30px 8% 40px;
+    min-height:400px;
 }
 
 .menu-title{
     text-align:center;
-    color:#8e211d;
-    font-family:"Playfair Display",serif;
+    color:#8b2925;
+    font-family:Georgia,serif;
     font-size:38px;
-    margin-bottom:25px;
+    margin-bottom:18px;
 }
 
-.menu-title::before,
-.menu-title::after{
+.menu-title:before,
+.menu-title:after{
     content:"❧";
-    color:#d6a431;
-    font-size:28px;
+    color:#d9a52a;
+    font-size:23px;
     margin:0 22px;
 }
-
-/* ================= CATEGORIES ================= */
 
 .categories{
     display:flex;
     justify-content:center;
-    gap:12px;
-    margin-bottom:15px;
+    gap:13px;
+    margin-bottom:10px;
     flex-wrap:wrap;
 }
 
 .category{
-    border:1px solid #ddd0bd;
+    border:1px solid #ddd4c6;
     background:#fffaf3;
-    border-radius:6px;
-    padding:9px 28px;
-    font-size:14px;
+    padding:9px 23px;
+    border-radius:7px;
     cursor:pointer;
+    font-size:13px;
+    color:#222;
 }
 
 .category.active{
-    background:#8d201c;
+    background:#8d2926;
     color:white;
-    border-color:#8d201c;
+    border-color:#8d2926;
 }
 
-/* ================= MENU CARDS ================= */
-
-.menu-grid{
-    max-width:1260px;
-    margin:auto;
-
+.food-grid{
+    max-width:1080px;
+    margin:0 auto;
     display:grid;
     grid-template-columns:repeat(5,1fr);
-    gap:16px;
+    gap:15px;
 }
 
 .card{
-    background:#fff;
+    background:#fffaf3;
     border-radius:9px;
     overflow:hidden;
-    box-shadow:0 3px 12px rgba(0,0,0,.15);
+    border:1px solid #ddd4c7;
+    box-shadow:0 3px 9px rgba(0,0,0,.12);
     position:relative;
 }
 
-.card-image{
-    width:100%;
+.food-img{
     height:108px;
+    position:relative;
+    overflow:hidden;
+}
+
+.food-img img{
+    width:100%;
+    height:100%;
     object-fit:cover;
     display:block;
 }
 
-.card-body{
-    padding:10px 12px;
-}
-
-.card h3{
-    font-size:15px;
-    margin-bottom:5px;
-}
-
-.card p{
-    color:#555;
-    font-size:12px;
-    line-height:1.4;
-    min-height:35px;
-}
-
-.price{
-    position:absolute;
-    right:12px;
-    top:118px;
-    color:#991f1a;
-    font-size:15px;
-    font-weight:bold;
-}
-
-.label{
+.tag{
     position:absolute;
     top:9px;
     left:9px;
-    background:#168329;
+    background:#078c2d;
     color:white;
-    border-radius:4px;
-    padding:5px 8px;
     font-size:10px;
+    padding:5px 8px;
+    border-radius:4px;
 }
 
-.label.hot{
-    background:#a40000;
+.tag.hot{
+    background:#b90000;
+}
+
+.heart{
+    position:absolute;
+    right:9px;
+    top:8px;
+    color:white;
+    font-size:18px;
+    text-shadow:0 1px 4px #000;
+}
+
+.card-content{
+    padding:10px 12px 12px;
+}
+
+.card-title{
+    font-weight:700;
+    font-size:14px;
+    display:flex;
+    justify-content:space-between;
+    gap:4px;
+}
+
+.price{
+    color:#a20f0c;
+    white-space:nowrap;
+}
+
+.card p{
+    font-size:12px;
+    color:#555;
+    line-height:1.4;
+    margin-top:5px;
 }
 
 /* ================= BOTTOM STRIP ================= */
 
 .bottom-strip{
-    background:#080604;
-    color:white;
-
+    background:#090704;
+    border-top:1px solid #9b7520;
+    border-bottom:1px solid #9b7520;
+    min-height:54px;
     display:grid;
     grid-template-columns:repeat(5,1fr);
-
-    padding:11px 5%;
-    border-top:1px solid #6d521b;
+    padding:7px 4%;
+    color:white;
 }
 
 .bottom-item{
     display:flex;
     align-items:center;
     gap:12px;
-    justify-content:center;
+    border-right:1px solid #4a4a4a;
+    padding:0 25px;
+}
+
+.bottom-item:last-child{
+    border:0;
 }
 
 .bottom-item i{
-    color:#f5c23c;
-    font-size:25px;
+    color:#f2c231;
+    font-size:24px;
 }
 
 .bottom-item strong{
     display:block;
-    color:#f5c23c;
-    font-size:13px;
+    color:#f2c231;
+    font-size:12px;
 }
 
 .bottom-item span{
-    color:#bbb;
+    color:#ccc;
     font-size:11px;
 }
 
@@ -455,59 +459,77 @@ body{
 
 .whatsapp{
     position:fixed;
-    right:22px;
-    bottom:20px;
-    width:56px;
-    height:56px;
+    right:24px;
+    bottom:24px;
+    width:52px;
+    height:52px;
     border-radius:50%;
-
-    background:#20c863;
+    background:#19c463;
     color:white;
-
     display:flex;
     align-items:center;
     justify-content:center;
-
-    font-size:31px;
-
+    font-size:29px;
     box-shadow:0 3px 15px rgba(0,0,0,.35);
-    text-decoration:none;
-
-    z-index:100;
+    z-index:50;
 }
 
-.whatsapp-text{
+.whatsapp-label{
     position:fixed;
-    right:80px;
-    bottom:35px;
+    right:76px;
+    bottom:39px;
     background:#111;
     color:white;
+    font-size:11px;
     padding:7px 10px;
     border-radius:5px;
-    font-size:11px;
-    z-index:100;
-}
-
-/* ================= FOOTER ================= */
-
-footer{
-    background:#050403;
-    color:#aaa;
-    text-align:center;
-    padding:25px;
-    border-top:1px solid #4b3814;
-}
-
-footer strong{
-    color:#f5c23c;
+    z-index:49;
 }
 
 /* ================= MOBILE ================= */
 
 @media(max-width:1000px){
 
-    .top-bar{
+    .topbar{
         padding:0 3%;
+    }
+
+    .navbar{
+        padding:0 4%;
+    }
+
+    .nav-links{
+        gap:18px;
+    }
+
+    .nav-buttons{
+        display:none;
+    }
+
+    .hero-content{
+        left:7%;
+    }
+
+    .features{
+        width:90%;
+    }
+
+    .food-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .bottom-strip{
+        grid-template-columns:repeat(3,1fr);
+    }
+}
+
+@media(max-width:700px){
+
+    .topbar{
+        height:auto;
+        padding:8px 4%;
+        flex-direction:column;
+        gap:5px;
         font-size:11px;
     }
 
@@ -516,232 +538,114 @@ footer strong{
         gap:10px;
     }
 
+    .social{
+        display:none;
+    }
+
     .navbar{
         height:auto;
-        padding:15px 4%;
+        padding:13px 5%;
         flex-direction:column;
-        gap:15px;
+        gap:10px;
     }
 
     .logo{
-        font-size:31px;
+        font-size:27px;
     }
 
     .nav-links{
-        gap:20px;
+        gap:15px;
         flex-wrap:wrap;
         justify-content:center;
     }
 
     .nav-links a{
-        padding:5px 0;
-        font-size:14px;
+        padding:4px;
+        font-size:12px;
     }
 
-    .nav-links a.active::after{
-        display:none;
-    }
-
-    .nav-buttons{
-        display:none;
+    .nav-links a.active:after{
+        bottom:-3px;
     }
 
     .hero{
-        min-height:500px;
-        background-position:center;
+        height:520px;
     }
 
     .hero-content{
-        width:90%;
-        padding-top:40px;
+        left:7%;
+        top:45px;
+        width:86%;
     }
 
     .hero h1{
-        font-size:48px;
+        font-size:46px;
     }
 
     .tagline{
-        font-size:20px;
+        font-size:19px;
+    }
+
+    .description{
+        font-size:13px;
     }
 
     .features{
         width:92%;
-        margin:-30px auto 0;
-        grid-template-columns:1fr 1fr;
-        gap:15px;
-    }
-
-    .feature{
-        border-right:none;
-        padding:10px;
-    }
-
-    .menu-section{
-        padding:35px 4%;
-    }
-
-    .menu-grid{
-        grid-template-columns:repeat(2,1fr);
-    }
-
-    .bottom-strip{
-        grid-template-columns:repeat(2,1fr);
-        gap:15px;
-    }
-}
-
-/* ================= SMALL PHONE ================= */
-
-@media(max-width:600px){
-
-    .top-bar{
-        height:38px;
-        font-size:9px;
-    }
-
-    .top-left span:last-child{
-        display:none;
-    }
-
-    .top-right span{
-        display:none;
-    }
-
-    .top-right i{
-        margin-right:5px;
-        font-size:15px;
-    }
-
-    .navbar{
-        padding:12px 10px;
-    }
-
-    .logo{
-        font-size:29px;
-    }
-
-    .nav-links{
-        gap:18px;
-    }
-
-    .nav-links a{
-        font-size:13px;
-    }
-
-    .hero{
-        min-height:460px;
-    }
-
-    .hero-content{
-        padding-top:35px;
-    }
-
-    .badge{
-        font-size:10px;
-    }
-
-    .hero h1{
-        font-size:43px;
-    }
-
-    .tagline{
-        font-size:18px;
-    }
-
-    .description{
-        font-size:12px;
-        max-width:310px;
-    }
-
-    .hero-buttons{
-        gap:8px;
-    }
-
-    .hero-btn{
-        padding:11px 16px;
-        font-size:12px;
-    }
-
-    .arrow{
-        width:35px;
-        height:35px;
-    }
-
-    .features{
         grid-template-columns:1fr;
-        margin-top:-25px;
-        padding:10px;
+        padding:8px 15px;
     }
 
     .feature{
-        justify-content:flex-start;
+        border-right:0;
         border-bottom:1px solid #555;
+        padding:12px 5px;
     }
 
     .feature:last-child{
-        border-bottom:none;
+        border-bottom:0;
+    }
+
+    .menu-section{
+        padding:25px 4%;
     }
 
     .menu-title{
-        font-size:32px;
+        font-size:30px;
     }
 
-    .menu-title::before,
-    .menu-title::after{
+    .menu-title:before,
+    .menu-title:after{
         margin:0 7px;
-        font-size:20px;
     }
 
-    .categories{
-        gap:7px;
-    }
-
-    .category{
-        padding:7px 12px;
-        font-size:11px;
-    }
-
-    .menu-grid{
-        grid-template-columns:1fr;
-        gap:18px;
-    }
-
-    .card-image{
-        height:200px;
-    }
-
-    .price{
-        top:210px;
+    .food-grid{
+        grid-template-columns:repeat(2,1fr);
     }
 
     .bottom-strip{
         grid-template-columns:1fr;
     }
 
-    .whatsapp{
-        width:50px;
-        height:50px;
-        font-size:27px;
-        right:15px;
-        bottom:15px;
+    .bottom-item{
+        padding:12px 10px;
+        border-right:0;
+        border-bottom:1px solid #444;
     }
 
-    .whatsapp-text{
+    .whatsapp-label{
         display:none;
     }
 }
-
 </style>
 </head>
 
 <body>
 
-<!-- ================= TOP BAR ================= -->
-
-<div class="top-bar">
+<!-- TOP BAR -->
+<div class="topbar">
 
     <div class="top-left">
-
         <span>
             <i class="fa-solid fa-location-dot"></i>
             Ferozepur, Punjab, India
@@ -751,7 +655,6 @@ footer strong{
             <i class="fa-regular fa-clock"></i>
             Open Daily: 8:00 AM – 11:00 PM
         </span>
-
     </div>
 
     <div class="top-right">
@@ -766,69 +669,68 @@ footer strong{
             info@warisdhaba.com
         </span>
 
-        <i class="fa-brands fa-facebook-f"></i>
-        <i class="fa-brands fa-instagram"></i>
-        <i class="fa-brands fa-youtube"></i>
-        <i class="fa-brands fa-whatsapp"></i>
+        <div class="social">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-whatsapp"></i>
+        </div>
 
     </div>
 
 </div>
 
 
-<!-- ================= NAVBAR ================= -->
-
+<!-- NAVIGATION -->
 <nav class="navbar">
 
     <div class="logo">
-        ༺ ਵਾਰਿਸ ਢਾਬਾ ༻
+        ❧ ਵਾਰਿਸ ਢਾਬਾ ❧
     </div>
 
     <div class="nav-links">
 
-        <a href="#home" class="active">Home</a>
+        <a href="#" class="active">Home</a>
         <a href="#menu">Menu</a>
-        <a href="#about">About Us</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#contact">Contact</a>
+        <a href="#">About Us</a>
+        <a href="#">Gallery</a>
+        <a href="#">Reviews</a>
+        <a href="#">Contact</a>
 
     </div>
 
     <div class="nav-buttons">
 
-        <a href="#contact" class="btn-outline">
-            <i class="fa-regular fa-calendar"></i>
+        <button class="btn">
+            <i class="fa-regular fa-calendar-check"></i>
             Book a Table
-        </a>
+        </button>
 
-        <a href="#menu" class="btn-gold">
+        <button class="btn gold">
             <i class="fa-solid fa-basket-shopping"></i>
             Order Online
-        </a>
+        </button>
 
     </div>
 
 </nav>
 
 
-<!-- ================= HERO ================= -->
+<!-- HERO -->
+<section class="hero">
 
-<section class="hero" id="home">
-
-    <div class="arrow left">
+    <button class="slider left">
         <i class="fa-solid fa-chevron-left"></i>
-    </div>
+    </button>
 
-    <div class="arrow right">
+    <button class="slider right">
         <i class="fa-solid fa-chevron-right"></i>
-    </div>
+    </button>
 
     <div class="hero-content">
 
         <div class="badge">
-            <i class="fa-solid fa-heart"></i>
-            Authentic Taste, Pure Love
+            ♥ Authentic Taste, Pure Love
         </div>
 
         <h1>ਵਾਰਿਸ ਢਾਬਾ</h1>
@@ -848,15 +750,15 @@ footer strong{
 
         <div class="hero-buttons">
 
-            <a href="#menu" class="hero-btn menu-btn">
+            <button class="btn gold" onclick="document.getElementById('menu').scrollIntoView()">
                 <i class="fa-solid fa-utensils"></i>
                 View Our Menu
-            </a>
+            </button>
 
-            <a href="#gallery" class="hero-btn video-btn">
+            <button class="btn">
                 <i class="fa-solid fa-play"></i>
                 Watch Video
-            </a>
+            </button>
 
         </div>
 
@@ -865,9 +767,8 @@ footer strong{
 </section>
 
 
-<!-- ================= FEATURES ================= -->
-
-<div class="features">
+<!-- FEATURE BAR -->
+<section class="features">
 
     <div class="feature">
         <i class="fa-regular fa-calendar-days"></i>
@@ -894,7 +795,7 @@ footer strong{
     </div>
 
     <div class="feature">
-        <i class="fa-solid fa-people-group"></i>
+        <i class="fa-solid fa-users"></i>
         <div>
             <h4>Family Restaurant</h4>
             <p>Perfect place for<br>family & friends</p>
@@ -909,181 +810,184 @@ footer strong{
         </div>
     </div>
 
-</div>
+</section>
 
 
-<!-- ================= MENU ================= -->
-
+<!-- MENU -->
 <section class="menu-section" id="menu">
 
-    <h2 class="menu-title">
-        Our Menu
-    </h2>
+    <h2 class="menu-title">Our Menu</h2>
 
     <div class="categories">
 
         <button class="category active">
-            <i class="fa-solid fa-table-cells"></i>
-            All Items
+            ▦ All Items
         </button>
 
         <button class="category">
-            <i class="fa-solid fa-fire"></i>
-            Starter
+            🔥 Starter
         </button>
 
         <button class="category">
-            <i class="fa-solid fa-cloche"></i>
-            Main Course
+            🍛 Main Course
         </button>
 
         <button class="category">
-            <i class="fa-solid fa-drumstick-bite"></i>
-            Tandoori
+            🍢 Tandoori
         </button>
 
         <button class="category">
-            <i class="fa-solid fa-bread-slice"></i>
-            Breads
+            🫓 Breads
         </button>
 
         <button class="category">
-            <i class="fa-solid fa-glass-water"></i>
-            Beverages
+            🥤 Beverages
         </button>
 
     </div>
 
 
-    <div class="menu-grid">
+    <div class="food-grid">
 
-        <!-- CARD 1 -->
-
+        <!-- SAMOSA -->
         <div class="card">
 
-            <span class="label">
-                Bestseller
-            </span>
+            <div class="food-img">
+                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=90">
 
-            <img class="card-image"
-            src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=90">
+                <span class="tag">Bestseller</span>
 
-            <div class="card-body">
+                <span class="heart">
+                    ♡
+                </span>
+            </div>
 
-                <h3>Samosa</h3>
+            <div class="card-content">
+
+                <div class="card-title">
+                    <span>Samosa</span>
+                    <span class="price">₹30</span>
+                </div>
 
                 <p>
-                    Crispy & spicy samosa served
-                    with mint chutney.
+                    Crispy & spicy samosa served with mint chutney.
                 </p>
 
             </div>
-
-            <span class="price">₹30</span>
 
         </div>
 
 
-        <!-- CARD 2 -->
-
+        <!-- PANEER -->
         <div class="card">
 
-            <span class="label">
-                Bestseller
-            </span>
+            <div class="food-img">
+                <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=800&q=90">
 
-            <img class="card-image"
-            src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=800&q=90">
+                <span class="tag">Bestseller</span>
 
-            <div class="card-body">
+                <span class="heart">
+                    ♡
+                </span>
+            </div>
 
-                <h3>Paneer Tikka</h3>
+            <div class="card-content">
+
+                <div class="card-title">
+                    <span>Paneer Tikka</span>
+                    <span class="price">₹180</span>
+                </div>
 
                 <p>
-                    Cottage cheese marinated in spices
-                    and grilled to perfection.
+                    Cottage cheese marinated in spices and grilled to perfection.
                 </p>
 
             </div>
-
-            <span class="price">₹180</span>
 
         </div>
 
 
-        <!-- CARD 3 -->
-
+        <!-- BUTTER CHICKEN -->
         <div class="card">
 
-            <span class="label hot">
-                Hot
-            </span>
+            <div class="food-img">
+                <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=90">
 
-            <img class="card-image"
-            src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=90">
+                <span class="tag hot">Hot</span>
 
-            <div class="card-body">
+                <span class="heart">
+                    ♡
+                </span>
+            </div>
 
-                <h3>Butter Chicken</h3>
+            <div class="card-content">
+
+                <div class="card-title">
+                    <span>Butter Chicken</span>
+                    <span class="price">₹250</span>
+                </div>
 
                 <p>
-                    Rich & creamy chicken curry
-                    cooked in buttery gravy.
+                    Rich & creamy chicken curry cooked in buttery gravy.
                 </p>
 
             </div>
-
-            <span class="price">₹250</span>
 
         </div>
 
 
-        <!-- CARD 4 -->
-
+        <!-- NAAN -->
         <div class="card">
 
-            <img class="card-image"
-            src="https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=800&q=90">
+            <div class="food-img">
+                <img src="https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=800&q=90">
 
-            <div class="card-body">
+                <span class="heart">
+                    ♡
+                </span>
+            </div>
 
-                <h3>Butter Naan</h3>
+            <div class="card-content">
+
+                <div class="card-title">
+                    <span>Butter Naan</span>
+                    <span class="price">₹40</span>
+                </div>
 
                 <p>
-                    Soft & fluffy naan bread
-                    topped with butter.
+                    Soft & fluffy naan bread topped with butter.
                 </p>
 
             </div>
-
-            <span class="price">₹40</span>
 
         </div>
 
 
-        <!-- CARD 5 -->
-
+        <!-- LASSI -->
         <div class="card">
 
-            <span class="label">
-                Bestseller
-            </span>
+            <div class="food-img">
+                <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=800&q=90">
 
-            <img class="card-image"
-            src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=90">
+                <span class="tag">Bestseller</span>
 
-            <div class="card-body">
+                <span class="heart">
+                    ♡
+                </span>
+            </div>
 
-                <h3>Sweet Lassi</h3>
+            <div class="card-content">
+
+                <div class="card-title">
+                    <span>Sweet Lassi</span>
+                    <span class="price">₹60</span>
+                </div>
 
                 <p>
-                    Refreshing yogurt drink
-                    to cool your day.
+                    Refreshing yogurt drink to cool your day.
                 </p>
 
             </div>
-
-            <span class="price">₹60</span>
 
         </div>
 
@@ -1092,97 +996,102 @@ footer strong{
 </section>
 
 
-<!-- ================= BOTTOM STRIP ================= -->
-
-<div class="bottom-strip">
+<!-- BOTTOM FEATURES -->
+<footer class="bottom-strip">
 
     <div class="bottom-item">
-
         <i class="fa-regular fa-heart"></i>
-
         <div>
             <strong>100% Pure Veg & Non-Veg</strong>
             <span>Fresh & hygienic food</span>
         </div>
-
     </div>
 
-
     <div class="bottom-item">
-
         <i class="fa-solid fa-cheese"></i>
-
         <div>
             <strong>Hygienic Kitchen</strong>
             <span>We maintain the highest standards</span>
         </div>
-
     </div>
 
-
     <div class="bottom-item">
-
         <i class="fa-solid fa-seedling"></i>
-
         <div>
             <strong>Quality Ingredients</strong>
             <span>Sourced fresh daily</span>
         </div>
-
     </div>
 
-
     <div class="bottom-item">
-
         <i class="fa-regular fa-calendar-days"></i>
-
         <div>
             <strong>Best Price</strong>
             <span>Great food, great value</span>
         </div>
-
     </div>
 
-
     <div class="bottom-item">
-
         <i class="fa-solid fa-headset"></i>
-
         <div>
             <strong>Customer Support</strong>
             <span>We're here to help you</span>
         </div>
-
     </div>
-
-</div>
-
-
-<!-- ================= WHATSAPP ================= -->
-
-<a class="whatsapp"
-href="https://wa.me/919876543210"
-target="_blank">
-
-    <i class="fa-brands fa-whatsapp"></i>
-
-</a>
-
-<div class="whatsapp-text">
-    Chat on WhatsApp
-</div>
-
-
-<!-- ================= FOOTER ================= -->
-
-<footer>
-
-    © 2026
-    <strong>ਵਾਰਿਸ ਢਾਬਾ</strong>
-    — All Rights Reserved.
 
 </footer>
 
+
+<!-- WHATSAPP -->
+<div class="whatsapp-label">
+    Chat on WhatsApp
+</div>
+
+<a class="whatsapp" href="https://wa.me/919876543210" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+
+<script>
+
+/* Category buttons */
+
+const categories = document.querySelectorAll(".category");
+
+categories.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        categories.forEach(btn => {
+            btn.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+    });
+
+});
+
+
+/* Heart buttons */
+
+document.querySelectorAll(".heart").forEach(heart => {
+
+    heart.addEventListener("click", () => {
+
+        if(heart.innerHTML.trim() === "♡"){
+            heart.innerHTML = "♥";
+            heart.style.color = "#e32b2b";
+        }else{
+            heart.innerHTML = "♡";
+            heart.style.color = "white";
+        }
+
+    });
+
+});
+
+</script>
 
 </body>
 </html>
